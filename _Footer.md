@@ -1,4 +1,4 @@
-Welcome to the Evil-Portals wiki!
+Ziggo Evil Portal Screenshots:
 
 
 ![2022-03-15 13 15 14](https://user-images.githubusercontent.com/17387175/158378292-32af4781-31b7-4ce8-aae0-f09285bc9262.png)
