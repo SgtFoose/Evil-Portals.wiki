@@ -1,7 +1,12 @@
 Welcome to the Evil-Portals wiki!
 ![2022-03-15 13 15 14](https://user-images.githubusercontent.com/17387175/158378292-32af4781-31b7-4ce8-aae0-f09285bc9262.png)
+
 ![2022-03-15 13 15 40](https://user-images.githubusercontent.com/17387175/158378301-dcd569c9-3f94-4e75-9c94-c12afb449874.png)
+
 ![2022-03-15 13 15 45](https://user-images.githubusercontent.com/17387175/158378303-af06d590-2c1e-4bf0-84dd-727b3a3c5ff1.png)
+
 ![MK7 Loot](https://user-images.githubusercontent.com/17387175/158378304-53adba1a-e799-49c0-a6b0-f2a0ce5805c9.png)
+
 ![MK7 Open Wifi](https://user-images.githubusercontent.com/17387175/158378305-ce7a9371-4b86-43d9-9469-4833801fa054.png)
+
 ![MK7 Settings](https://user-images.githubusercontent.com/17387175/158378306-8f1efec3-2f33-48ab-bbac-72ed1cceae37.png)
