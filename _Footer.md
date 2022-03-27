@@ -8,9 +8,6 @@ McDonalds EP iPhone:
 
 
 
-
-![iPhone](https://user-images.githubusercontent.com/17387175/160284656-2e488095-87a4-4b7c-8075-b0cfd73625ed.png)
-
 ![2022-03-15 13 15 14](https://user-images.githubusercontent.com/17387175/158378292-32af4781-31b7-4ce8-aae0-f09285bc9262.png)
 
 ![2022-03-15 13 15 40](https://user-images.githubusercontent.com/17387175/158378301-dcd569c9-3f94-4e75-9c94-c12afb449874.png)
